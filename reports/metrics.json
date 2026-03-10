@@ -1,0 +1,24 @@
+{
+  "trained_at": "2026-03-10T14:10:15.412306Z",
+  "dataset_rows": 5572,
+  "test_size": 0.2,
+  "models": {
+    "naive_bayes": {
+      "accuracy": 0.9713004484304932,
+      "precision": 1.0,
+      "recall": 0.785234899328859
+    },
+    "logistic_regression": {
+      "accuracy": 0.9766816143497757,
+      "precision": 0.9072847682119205,
+      "recall": 0.9194630872483222
+    }
+  },
+  "selected_model": "logistic_regression",
+  "selected_model_metrics": {
+    "accuracy": 0.9766816143497757,
+    "precision": 0.9072847682119205,
+    "recall": 0.9194630872483222
+  },
+  "model_path": "D:\\MiniProject\\models\\spam_pipeline.joblib"
+}
